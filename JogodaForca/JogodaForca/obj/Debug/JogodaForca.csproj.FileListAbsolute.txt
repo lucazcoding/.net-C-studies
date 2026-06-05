@@ -1,0 +1,7 @@
+C:\CursoC#\JogodaForca\JogodaForca\bin\Debug\JogodaForca.exe.config
+C:\CursoC#\JogodaForca\JogodaForca\bin\Debug\JogodaForca.exe
+C:\CursoC#\JogodaForca\JogodaForca\bin\Debug\JogodaForca.pdb
+C:\CursoC#\JogodaForca\JogodaForca\obj\Debug\JogodaForca.csproj.AssemblyReference.cache
+C:\CursoC#\JogodaForca\JogodaForca\obj\Debug\JogodaForca.csproj.CoreCompileInputs.cache
+C:\CursoC#\JogodaForca\JogodaForca\obj\Debug\JogodaForca.exe
+C:\CursoC#\JogodaForca\JogodaForca\obj\Debug\JogodaForca.pdb
