@@ -1,0 +1,7 @@
+C:\CursoC#\InverterNomes\InverterNomes\bin\Debug\InverterNomes.exe.config
+C:\CursoC#\InverterNomes\InverterNomes\bin\Debug\InverterNomes.exe
+C:\CursoC#\InverterNomes\InverterNomes\bin\Debug\InverterNomes.pdb
+C:\CursoC#\InverterNomes\InverterNomes\obj\Debug\InverterNomes.csproj.AssemblyReference.cache
+C:\CursoC#\InverterNomes\InverterNomes\obj\Debug\InverterNomes.csproj.CoreCompileInputs.cache
+C:\CursoC#\InverterNomes\InverterNomes\obj\Debug\InverterNomes.exe
+C:\CursoC#\InverterNomes\InverterNomes\obj\Debug\InverterNomes.pdb

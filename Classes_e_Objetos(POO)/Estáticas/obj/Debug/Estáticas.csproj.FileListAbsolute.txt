@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\bin\Debug\Estáticas.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\bin\Debug\Estáticas.exe
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\bin\Debug\Estáticas.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\obj\Debug\Estáticas.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\obj\Debug\Estáticas.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\obj\Debug\Estáticas.exe
+C:\CursoC#\Classes_e_Objetos(POO)\Estáticas\obj\Debug\Estáticas.pdb

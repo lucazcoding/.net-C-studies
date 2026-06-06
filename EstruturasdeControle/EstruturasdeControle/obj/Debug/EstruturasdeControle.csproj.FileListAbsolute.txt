@@ -1,0 +1,7 @@
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\bin\Debug\EstruturasdeControle.exe.config
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\bin\Debug\EstruturasdeControle.exe
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\bin\Debug\EstruturasdeControle.pdb
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\obj\Debug\EstruturasdeControle.csproj.AssemblyReference.cache
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\obj\Debug\EstruturasdeControle.csproj.CoreCompileInputs.cache
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\obj\Debug\EstruturasdeControle.exe
+C:\CursoC#\EstruturasdeControle\EstruturasdeControle\obj\Debug\EstruturasdeControle.pdb

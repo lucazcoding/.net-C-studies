@@ -1,0 +1,10 @@
+C:\CursoC#\Responsividade\bin\Debug\Responsividade.exe.config
+C:\CursoC#\Responsividade\bin\Debug\Responsividade.exe
+C:\CursoC#\Responsividade\bin\Debug\Responsividade.pdb
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.csproj.AssemblyReference.cache
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.Form1.resources
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.Properties.Resources.resources
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.csproj.GenerateResource.cache
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.csproj.CoreCompileInputs.cache
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.exe
+C:\CursoC#\Responsividade\obj\Debug\Responsividade.pdb

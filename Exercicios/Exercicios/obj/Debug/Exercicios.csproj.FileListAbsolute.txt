@@ -1,0 +1,7 @@
+C:\CursoC#\Exercicios\Exercicios\bin\Debug\Exercicios.exe.config
+C:\CursoC#\Exercicios\Exercicios\bin\Debug\Exercicios.exe
+C:\CursoC#\Exercicios\Exercicios\bin\Debug\Exercicios.pdb
+C:\CursoC#\Exercicios\Exercicios\obj\Debug\Exercicios.csproj.AssemblyReference.cache
+C:\CursoC#\Exercicios\Exercicios\obj\Debug\Exercicios.csproj.CoreCompileInputs.cache
+C:\CursoC#\Exercicios\Exercicios\obj\Debug\Exercicios.exe
+C:\CursoC#\Exercicios\Exercicios\obj\Debug\Exercicios.pdb

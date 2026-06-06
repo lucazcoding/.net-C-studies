@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FatorialRecursivo", "FatorialRecursivo\FatorialRecursivo.csproj", "{ABAFFF87-804A-4D22-BEF0-981CA235C630}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABAFFF87-804A-4D22-BEF0-981CA235C630}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABAFFF87-804A-4D22-BEF0-981CA235C630}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABAFFF87-804A-4D22-BEF0-981CA235C630}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABAFFF87-804A-4D22-BEF0-981CA235C630}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C26FF2D-7DCA-436B-99CE-89276F548FE9}
+	EndGlobalSection
+EndGlobal

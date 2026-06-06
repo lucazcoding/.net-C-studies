@@ -1,0 +1,10 @@
+C:\CursoC#\TransferirArquivoServidor\bin\Debug\TransferirArquivoServidor.exe.config
+C:\CursoC#\TransferirArquivoServidor\bin\Debug\TransferirArquivoServidor.exe
+C:\CursoC#\TransferirArquivoServidor\bin\Debug\TransferirArquivoServidor.pdb
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.csproj.AssemblyReference.cache
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.Form1.resources
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.Properties.Resources.resources
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.csproj.GenerateResource.cache
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.csproj.CoreCompileInputs.cache
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.exe
+C:\CursoC#\TransferirArquivoServidor\obj\Debug\TransferirArquivoServidor.pdb

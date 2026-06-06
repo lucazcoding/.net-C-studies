@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode", "LeetCode.csproj", "{EC967138-54F5-4349-AA14-4AEDA3B776EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC967138-54F5-4349-AA14-4AEDA3B776EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC967138-54F5-4349-AA14-4AEDA3B776EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC967138-54F5-4349-AA14-4AEDA3B776EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC967138-54F5-4349-AA14-4AEDA3B776EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B79203A-A7F6-4083-8792-5F9567E6ECA7}
+	EndGlobalSection
+EndGlobal

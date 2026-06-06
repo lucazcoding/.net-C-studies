@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\bin\Debug\MetodoConstrutor.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\bin\Debug\MetodoConstrutor.exe
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\bin\Debug\MetodoConstrutor.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\obj\Debug\MetodoConstrutor.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\obj\Debug\MetodoConstrutor.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\obj\Debug\MetodoConstrutor.exe
+C:\CursoC#\Classes_e_Objetos(POO)\MetodoConstrutor\obj\Debug\MetodoConstrutor.pdb

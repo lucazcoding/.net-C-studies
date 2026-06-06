@@ -1,0 +1,7 @@
+C:\CursoC#\Fibonnaci\Fibonnaci\obj\Debug\Fibonnaci.csproj.AssemblyReference.cache
+C:\CursoC#\Fibonnaci\Fibonnaci\obj\Debug\Fibonnaci.csproj.CoreCompileInputs.cache
+C:\CursoC#\Fibonnaci\Fibonnaci\bin\Debug\Fibonnaci.exe.config
+C:\CursoC#\Fibonnaci\Fibonnaci\bin\Debug\Fibonnaci.exe
+C:\CursoC#\Fibonnaci\Fibonnaci\bin\Debug\Fibonnaci.pdb
+C:\CursoC#\Fibonnaci\Fibonnaci\obj\Debug\Fibonnaci.exe
+C:\CursoC#\Fibonnaci\Fibonnaci\obj\Debug\Fibonnaci.pdb

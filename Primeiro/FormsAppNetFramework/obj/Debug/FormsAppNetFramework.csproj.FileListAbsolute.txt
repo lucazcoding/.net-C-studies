@@ -1,0 +1,10 @@
+C:\CursoC#\Primeiro\FormsAppNetFramework\bin\Debug\FormsAppNetFramework.exe.config
+C:\CursoC#\Primeiro\FormsAppNetFramework\bin\Debug\FormsAppNetFramework.exe
+C:\CursoC#\Primeiro\FormsAppNetFramework\bin\Debug\FormsAppNetFramework.pdb
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.csproj.AssemblyReference.cache
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.Properties.Resources.resources
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.csproj.GenerateResource.cache
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.csproj.CoreCompileInputs.cache
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.exe
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.pdb
+C:\CursoC#\Primeiro\FormsAppNetFramework\obj\Debug\FormsAppNetFramework.Form1.resources

@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\bin\Debug\PropriedadesGet_Set.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\bin\Debug\PropriedadesGet_Set.exe
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\bin\Debug\PropriedadesGet_Set.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\obj\Debug\PropriedadesGet_Set.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\obj\Debug\PropriedadesGet_Set.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\obj\Debug\PropriedadesGet_Set.exe
+C:\CursoC#\Classes_e_Objetos(POO)\PropriedadesGet_Set\obj\Debug\PropriedadesGet_Set.pdb

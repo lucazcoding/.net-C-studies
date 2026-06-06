@@ -1,0 +1,7 @@
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\bin\Debug\ConsoleAppNetFramework.exe.config
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\bin\Debug\ConsoleAppNetFramework.exe
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\bin\Debug\ConsoleAppNetFramework.pdb
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\obj\Debug\ConsoleAppNetFramework.csproj.AssemblyReference.cache
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\obj\Debug\ConsoleAppNetFramework.csproj.CoreCompileInputs.cache
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\obj\Debug\ConsoleAppNetFramework.exe
+C:\CursoC#\Primeiro\ConsoleAppNetFramework\obj\Debug\ConsoleAppNetFramework.pdb

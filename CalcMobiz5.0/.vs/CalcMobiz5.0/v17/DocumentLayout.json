@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CursoC#\\CalcMobiz5.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|C:\\CursoC#\\CalcMobiz5.0\\calcmobiz5.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|solutionrelative:calcmobiz5.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|C:\\CursoC#\\CalcMobiz5.0\\calcmobiz5.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|solutionrelative:calcmobiz5.0\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|c:\\cursoc#\\calcmobiz5.0\\calcmobiz5.0\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E603217-A62E-4055-81A0-66D7EF01F63F}|CalcMobiz5.0\\CalcMobiz5.0.csproj|solutionrelative:calcmobiz5.0\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CalcMobiz5.0\\Form1.Designer.cs",
+              "ToolTip": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.Designer.cs",
+              "RelativeToolTip": "CalcMobiz5.0\\Form1.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA2wOkHAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T21:01:29.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.cs",
+              "RelativeDocumentMoniker": "CalcMobiz5.0\\Form1.cs",
+              "ToolTip": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.cs [Design]",
+              "RelativeToolTip": "CalcMobiz5.0\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T21:01:34.531Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.cs",
+              "RelativeDocumentMoniker": "CalcMobiz5.0\\Form1.cs",
+              "ToolTip": "C:\\CursoC#\\CalcMobiz5.0\\CalcMobiz5.0\\Form1.cs",
+              "RelativeToolTip": "CalcMobiz5.0\\Form1.cs",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAgwD8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T21:56:11.456Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

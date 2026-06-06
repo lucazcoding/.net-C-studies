@@ -1,0 +1,10 @@
+C:\CursoC#\ManipularString\ManipularString\bin\Debug\ManipularString.exe.config
+C:\CursoC#\ManipularString\ManipularString\bin\Debug\ManipularString.exe
+C:\CursoC#\ManipularString\ManipularString\bin\Debug\ManipularString.pdb
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.csproj.AssemblyReference.cache
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.Form1.resources
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.Properties.Resources.resources
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.csproj.GenerateResource.cache
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.csproj.CoreCompileInputs.cache
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.exe
+C:\CursoC#\ManipularString\ManipularString\obj\Debug\ManipularString.pdb

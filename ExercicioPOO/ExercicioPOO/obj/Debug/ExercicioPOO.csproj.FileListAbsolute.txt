@@ -1,0 +1,7 @@
+C:\CursoC#\ExercicioPOO\ExercicioPOO\bin\Debug\ExercicioPOO.exe.config
+C:\CursoC#\ExercicioPOO\ExercicioPOO\bin\Debug\ExercicioPOO.exe
+C:\CursoC#\ExercicioPOO\ExercicioPOO\bin\Debug\ExercicioPOO.pdb
+C:\CursoC#\ExercicioPOO\ExercicioPOO\obj\Debug\ExercicioPOO.csproj.AssemblyReference.cache
+C:\CursoC#\ExercicioPOO\ExercicioPOO\obj\Debug\ExercicioPOO.csproj.CoreCompileInputs.cache
+C:\CursoC#\ExercicioPOO\ExercicioPOO\obj\Debug\ExercicioPOO.exe
+C:\CursoC#\ExercicioPOO\ExercicioPOO\obj\Debug\ExercicioPOO.pdb

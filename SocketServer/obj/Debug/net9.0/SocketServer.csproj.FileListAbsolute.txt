@@ -1,0 +1,14 @@
+C:\CursoC#\SocketServer\bin\Debug\net9.0\SocketServer.exe
+C:\CursoC#\SocketServer\bin\Debug\net9.0\SocketServer.deps.json
+C:\CursoC#\SocketServer\bin\Debug\net9.0\SocketServer.runtimeconfig.json
+C:\CursoC#\SocketServer\bin\Debug\net9.0\SocketServer.dll
+C:\CursoC#\SocketServer\bin\Debug\net9.0\SocketServer.pdb
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.AssemblyInfoInputs.cache
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.AssemblyInfo.cs
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.csproj.CoreCompileInputs.cache
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.dll
+C:\CursoC#\SocketServer\obj\Debug\net9.0\refint\SocketServer.dll
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.pdb
+C:\CursoC#\SocketServer\obj\Debug\net9.0\SocketServer.genruntimeconfig.cache
+C:\CursoC#\SocketServer\obj\Debug\net9.0\ref\SocketServer.dll

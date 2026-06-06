@@ -1,0 +1,7 @@
+C:\CursoC#\Calc_IMC\Calc_IMC\bin\Debug\Calc_IMC.exe.config
+C:\CursoC#\Calc_IMC\Calc_IMC\bin\Debug\Calc_IMC.exe
+C:\CursoC#\Calc_IMC\Calc_IMC\bin\Debug\Calc_IMC.pdb
+C:\CursoC#\Calc_IMC\Calc_IMC\obj\Debug\Calc_IMC.csproj.AssemblyReference.cache
+C:\CursoC#\Calc_IMC\Calc_IMC\obj\Debug\Calc_IMC.csproj.CoreCompileInputs.cache
+C:\CursoC#\Calc_IMC\Calc_IMC\obj\Debug\Calc_IMC.exe
+C:\CursoC#\Calc_IMC\Calc_IMC\obj\Debug\Calc_IMC.pdb

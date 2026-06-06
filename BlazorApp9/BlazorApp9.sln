@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp9", "BlazorApp9\BlazorApp9.csproj", "{45D4363F-0D70-4E64-9DB5-17E0BA1FF2B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp9.Client", "BlazorApp9.Client\BlazorApp9.Client.csproj", "{45C7D8C0-BC66-45B2-9189-C59E6BC183A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45D4363F-0D70-4E64-9DB5-17E0BA1FF2B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45D4363F-0D70-4E64-9DB5-17E0BA1FF2B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45D4363F-0D70-4E64-9DB5-17E0BA1FF2B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45D4363F-0D70-4E64-9DB5-17E0BA1FF2B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45C7D8C0-BC66-45B2-9189-C59E6BC183A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45C7D8C0-BC66-45B2-9189-C59E6BC183A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45C7D8C0-BC66-45B2-9189-C59E6BC183A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45C7D8C0-BC66-45B2-9189-C59E6BC183A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89441A96-CE9F-409D-9B40-E9D325AEAC0E}
+	EndGlobalSection
+EndGlobal

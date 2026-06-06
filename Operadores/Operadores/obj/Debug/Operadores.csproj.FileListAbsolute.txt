@@ -1,0 +1,7 @@
+C:\CursoC#\Operadores\Operadores\bin\Debug\Operadores.exe.config
+C:\CursoC#\Operadores\Operadores\bin\Debug\Operadores.exe
+C:\CursoC#\Operadores\Operadores\bin\Debug\Operadores.pdb
+C:\CursoC#\Operadores\Operadores\obj\Debug\Operadores.csproj.AssemblyReference.cache
+C:\CursoC#\Operadores\Operadores\obj\Debug\Operadores.csproj.CoreCompileInputs.cache
+C:\CursoC#\Operadores\Operadores\obj\Debug\Operadores.exe
+C:\CursoC#\Operadores\Operadores\obj\Debug\Operadores.pdb

@@ -1,0 +1,7 @@
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\bin\Debug\JogoForcaPOO.exe.config
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\bin\Debug\JogoForcaPOO.exe
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\bin\Debug\JogoForcaPOO.pdb
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\obj\Debug\JogoForcaPOO.csproj.AssemblyReference.cache
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\obj\Debug\JogoForcaPOO.csproj.CoreCompileInputs.cache
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\obj\Debug\JogoForcaPOO.exe
+C:\CursoC#\JogoForcaPOO\JogoForcaPOO\obj\Debug\JogoForcaPOO.pdb

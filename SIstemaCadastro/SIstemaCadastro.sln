@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIstemaCadastro", "SIstemaCadastro\SIstemaCadastro.csproj", "{1390EF19-2154-4120-BAF7-7BF3C58BD621}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1390EF19-2154-4120-BAF7-7BF3C58BD621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1390EF19-2154-4120-BAF7-7BF3C58BD621}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1390EF19-2154-4120-BAF7-7BF3C58BD621}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1390EF19-2154-4120-BAF7-7BF3C58BD621}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B0B92409-202C-4557-8D34-F7838B4BB240}
+	EndGlobalSection
+EndGlobal

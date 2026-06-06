@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CursoC#\\Aplicacao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A28F766-F9C4-41EB-B916-5EBC73AE8336}|Aplicacao.csproj|C:\\CursoC#\\Aplicacao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A28F766-F9C4-41EB-B916-5EBC73AE8336}|Aplicacao.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A28F766-F9C4-41EB-B916-5EBC73AE8336}|Aplicacao.csproj|c:\\cursoc#\\aplicacao\\lapis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A28F766-F9C4-41EB-B916-5EBC73AE8336}|Aplicacao.csproj|solutionrelative:lapis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lapis.cs",
+              "DocumentMoniker": "C:\\CursoC#\\Aplicacao\\Lapis.cs",
+              "RelativeDocumentMoniker": "Lapis.cs",
+              "ToolTip": "C:\\CursoC#\\Aplicacao\\Lapis.cs",
+              "RelativeToolTip": "Lapis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T01:12:48.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CursoC#\\Aplicacao\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\CursoC#\\Aplicacao\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:32:25.663Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaMercado", "SistemaMercado.csproj", "{3ADF19C7-6A76-4CD4-B5A7-1A31B294BF2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3ADF19C7-6A76-4CD4-B5A7-1A31B294BF2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ADF19C7-6A76-4CD4-B5A7-1A31B294BF2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ADF19C7-6A76-4CD4-B5A7-1A31B294BF2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ADF19C7-6A76-4CD4-B5A7-1A31B294BF2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82B2E5CE-869A-4DDD-A42B-C069260328FA}
+	EndGlobalSection
+EndGlobal

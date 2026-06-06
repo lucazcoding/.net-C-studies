@@ -1,0 +1,14 @@
+C:\CursoC#\Primeiro\ConsoleAppDotNet\bin\Debug\net9.0\ConsoleAppDotNet.exe
+C:\CursoC#\Primeiro\ConsoleAppDotNet\bin\Debug\net9.0\ConsoleAppDotNet.deps.json
+C:\CursoC#\Primeiro\ConsoleAppDotNet\bin\Debug\net9.0\ConsoleAppDotNet.runtimeconfig.json
+C:\CursoC#\Primeiro\ConsoleAppDotNet\bin\Debug\net9.0\ConsoleAppDotNet.dll
+C:\CursoC#\Primeiro\ConsoleAppDotNet\bin\Debug\net9.0\ConsoleAppDotNet.pdb
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.AssemblyInfoInputs.cache
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.AssemblyInfo.cs
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.csproj.CoreCompileInputs.cache
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.dll
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\refint\ConsoleAppDotNet.dll
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.pdb
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ConsoleAppDotNet.genruntimeconfig.cache
+C:\CursoC#\Primeiro\ConsoleAppDotNet\obj\Debug\net9.0\ref\ConsoleAppDotNet.dll

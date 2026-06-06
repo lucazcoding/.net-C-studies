@@ -1,0 +1,8 @@
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\bin\Debug\FatorialRecursivo.exe.config
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\bin\Debug\FatorialRecursivo.exe
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\bin\Debug\FatorialRecursivo.pdb
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\obj\Debug\FatorialRecursivo.csproj.AssemblyReference.cache
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\obj\Debug\FatorialRecursivo.csproj.CoreCompileInputs.cache
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\obj\Debug\FatorialRecursivo.exe
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\obj\Debug\FatorialRecursivo.pdb
+C:\CursoC#\FatorialRecursivo\FatorialRecursivo\obj\Debug\FatorialRecursivo.exe.config

@@ -1,0 +1,4 @@
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\wwwroot\appsettings.json
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\wwwroot\appsettings.Development.json
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json

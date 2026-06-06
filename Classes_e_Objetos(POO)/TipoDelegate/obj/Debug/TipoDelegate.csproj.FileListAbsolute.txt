@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\bin\Debug\TipoDelegate.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\bin\Debug\TipoDelegate.exe
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\bin\Debug\TipoDelegate.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\obj\Debug\TipoDelegate.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\obj\Debug\TipoDelegate.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\obj\Debug\TipoDelegate.exe
+C:\CursoC#\Classes_e_Objetos(POO)\TipoDelegate\obj\Debug\TipoDelegate.pdb

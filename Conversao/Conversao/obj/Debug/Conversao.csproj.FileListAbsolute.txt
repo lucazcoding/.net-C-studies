@@ -1,0 +1,7 @@
+C:\CursoC#\Conversao\Conversao\bin\Debug\Conversao.exe.config
+C:\CursoC#\Conversao\Conversao\bin\Debug\Conversao.exe
+C:\CursoC#\Conversao\Conversao\bin\Debug\Conversao.pdb
+C:\CursoC#\Conversao\Conversao\obj\Debug\Conversao.csproj.AssemblyReference.cache
+C:\CursoC#\Conversao\Conversao\obj\Debug\Conversao.csproj.CoreCompileInputs.cache
+C:\CursoC#\Conversao\Conversao\obj\Debug\Conversao.exe
+C:\CursoC#\Conversao\Conversao\obj\Debug\Conversao.pdb

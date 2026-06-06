@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\bin\Debug\TermoThis.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\bin\Debug\TermoThis.exe
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\bin\Debug\TermoThis.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\obj\Debug\TermoThis.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\obj\Debug\TermoThis.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\obj\Debug\TermoThis.exe
+C:\CursoC#\Classes_e_Objetos(POO)\TermoThis\obj\Debug\TermoThis.pdb

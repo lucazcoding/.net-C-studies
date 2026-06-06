@@ -1,0 +1,14 @@
+C:\CursoC#\TestAPI\bin\Debug\net9.0\TestAPI.exe
+C:\CursoC#\TestAPI\bin\Debug\net9.0\TestAPI.deps.json
+C:\CursoC#\TestAPI\bin\Debug\net9.0\TestAPI.runtimeconfig.json
+C:\CursoC#\TestAPI\bin\Debug\net9.0\TestAPI.dll
+C:\CursoC#\TestAPI\bin\Debug\net9.0\TestAPI.pdb
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.AssemblyInfoInputs.cache
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.AssemblyInfo.cs
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.csproj.CoreCompileInputs.cache
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.dll
+C:\CursoC#\TestAPI\obj\Debug\net9.0\refint\TestAPI.dll
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.pdb
+C:\CursoC#\TestAPI\obj\Debug\net9.0\TestAPI.genruntimeconfig.cache
+C:\CursoC#\TestAPI\obj\Debug\net9.0\ref\TestAPI.dll

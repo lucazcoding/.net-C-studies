@@ -1,0 +1,7 @@
+C:\CursoC#\LeetCode\bin\Debug\LeetCode.exe.config
+C:\CursoC#\LeetCode\bin\Debug\LeetCode.exe
+C:\CursoC#\LeetCode\bin\Debug\LeetCode.pdb
+C:\CursoC#\LeetCode\obj\Debug\LeetCode.csproj.AssemblyReference.cache
+C:\CursoC#\LeetCode\obj\Debug\LeetCode.csproj.CoreCompileInputs.cache
+C:\CursoC#\LeetCode\obj\Debug\LeetCode.exe
+C:\CursoC#\LeetCode\obj\Debug\LeetCode.pdb

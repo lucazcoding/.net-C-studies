@@ -1,0 +1,10 @@
+C:\CursoC#\MobizCardapioCsv\bin\Debug\MobizCardapioCsv.exe.config
+C:\CursoC#\MobizCardapioCsv\bin\Debug\MobizCardapioCsv.exe
+C:\CursoC#\MobizCardapioCsv\bin\Debug\MobizCardapioCsv.pdb
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.csproj.AssemblyReference.cache
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.Form1.resources
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.Properties.Resources.resources
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.csproj.GenerateResource.cache
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.csproj.CoreCompileInputs.cache
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.exe
+C:\CursoC#\MobizCardapioCsv\obj\Debug\MobizCardapioCsv.pdb

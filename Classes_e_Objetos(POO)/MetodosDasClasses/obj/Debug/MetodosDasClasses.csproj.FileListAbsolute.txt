@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\bin\Debug\MetodosDasClasses.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\bin\Debug\MetodosDasClasses.exe
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\bin\Debug\MetodosDasClasses.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\obj\Debug\MetodosDasClasses.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\obj\Debug\MetodosDasClasses.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\obj\Debug\MetodosDasClasses.exe
+C:\CursoC#\Classes_e_Objetos(POO)\MetodosDasClasses\obj\Debug\MetodosDasClasses.pdb

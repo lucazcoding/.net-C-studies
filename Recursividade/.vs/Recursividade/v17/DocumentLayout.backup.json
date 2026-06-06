@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CursoC#\\Recursividade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{239B4A35-47E3-4903-9B1C-946B17755755}|Recursividade\\Recursividade.csproj|c:\\cursoc#\\recursividade\\recursividade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{239B4A35-47E3-4903-9B1C-946B17755755}|Recursividade\\Recursividade.csproj|solutionrelative:recursividade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{239B4A35-47E3-4903-9B1C-946B17755755}|Recursividade\\Recursividade.csproj|c:\\cursoc#\\recursividade\\recursividade\\recursiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{239B4A35-47E3-4903-9B1C-946B17755755}|Recursividade\\Recursividade.csproj|solutionrelative:recursividade\\recursiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Recursiva.cs",
+              "DocumentMoniker": "C:\\CursoC#\\Recursividade\\Recursividade\\Recursiva.cs",
+              "RelativeDocumentMoniker": "Recursividade\\Recursiva.cs",
+              "ToolTip": "C:\\CursoC#\\Recursividade\\Recursividade\\Recursiva.cs",
+              "RelativeToolTip": "Recursividade\\Recursiva.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAawBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:47:10.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CursoC#\\Recursividade\\Recursividade\\Program.cs",
+              "RelativeDocumentMoniker": "Recursividade\\Program.cs",
+              "ToolTip": "C:\\CursoC#\\Recursividade\\Recursividade\\Program.cs",
+              "RelativeToolTip": "Recursividade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:44:26.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

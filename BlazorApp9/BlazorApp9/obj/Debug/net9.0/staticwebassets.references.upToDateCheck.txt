@@ -1,0 +1,4 @@
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\CursoC#\BlazorApp9\BlazorApp9.Client\obj\Debug\net9.0\staticwebassets.build.json

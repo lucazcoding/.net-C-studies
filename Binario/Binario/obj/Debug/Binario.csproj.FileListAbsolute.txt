@@ -1,0 +1,7 @@
+C:\CursoC#\Binario\Binario\bin\Debug\Binario.exe.config
+C:\CursoC#\Binario\Binario\bin\Debug\Binario.exe
+C:\CursoC#\Binario\Binario\bin\Debug\Binario.pdb
+C:\CursoC#\Binario\Binario\obj\Debug\Binario.csproj.AssemblyReference.cache
+C:\CursoC#\Binario\Binario\obj\Debug\Binario.csproj.CoreCompileInputs.cache
+C:\CursoC#\Binario\Binario\obj\Debug\Binario.exe
+C:\CursoC#\Binario\Binario\obj\Debug\Binario.pdb

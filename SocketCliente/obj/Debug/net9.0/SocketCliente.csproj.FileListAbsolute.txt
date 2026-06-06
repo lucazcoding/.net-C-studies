@@ -1,0 +1,14 @@
+C:\CursoC#\SocketCliente\bin\Debug\net9.0\SocketCliente.exe
+C:\CursoC#\SocketCliente\bin\Debug\net9.0\SocketCliente.deps.json
+C:\CursoC#\SocketCliente\bin\Debug\net9.0\SocketCliente.runtimeconfig.json
+C:\CursoC#\SocketCliente\bin\Debug\net9.0\SocketCliente.dll
+C:\CursoC#\SocketCliente\bin\Debug\net9.0\SocketCliente.pdb
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.AssemblyInfoInputs.cache
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.AssemblyInfo.cs
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.csproj.CoreCompileInputs.cache
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.dll
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\refint\SocketCliente.dll
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.pdb
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\SocketCliente.genruntimeconfig.cache
+C:\CursoC#\SocketCliente\obj\Debug\net9.0\ref\SocketCliente.dll

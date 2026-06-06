@@ -1,0 +1,7 @@
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\bin\Debug\ColecoesArrayMatrizVetor.exe.config
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\bin\Debug\ColecoesArrayMatrizVetor.exe
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\bin\Debug\ColecoesArrayMatrizVetor.pdb
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\obj\Debug\ColecoesArrayMatrizVetor.csproj.AssemblyReference.cache
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\obj\Debug\ColecoesArrayMatrizVetor.csproj.CoreCompileInputs.cache
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\obj\Debug\ColecoesArrayMatrizVetor.exe
+C:\CursoC#\ColecoesArrayMatrizVetor\ColecoesArrayMatrizVetor\obj\Debug\ColecoesArrayMatrizVetor.pdb

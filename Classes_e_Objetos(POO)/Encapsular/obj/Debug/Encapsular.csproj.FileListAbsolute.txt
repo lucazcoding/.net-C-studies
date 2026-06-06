@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\bin\Debug\Encapsular.exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\bin\Debug\Encapsular.exe
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\bin\Debug\Encapsular.pdb
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\obj\Debug\Encapsular.csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\obj\Debug\Encapsular.csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\obj\Debug\Encapsular.exe
+C:\CursoC#\Classes_e_Objetos(POO)\Encapsular\obj\Debug\Encapsular.pdb

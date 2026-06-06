@@ -1,0 +1,7 @@
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\bin\Debug\ConversordeTemperaturas.exe.config
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\bin\Debug\ConversordeTemperaturas.exe
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\bin\Debug\ConversordeTemperaturas.pdb
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\obj\Debug\ConversordeTemperaturas.csproj.AssemblyReference.cache
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\obj\Debug\ConversordeTemperaturas.csproj.CoreCompileInputs.cache
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\obj\Debug\ConversordeTemperaturas.exe
+C:\CursoC#\ConversordeTemperaturas\ConversordeTemperaturas\obj\Debug\ConversordeTemperaturas.pdb

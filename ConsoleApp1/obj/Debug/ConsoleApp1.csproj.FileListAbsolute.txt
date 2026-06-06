@@ -1,0 +1,7 @@
+C:\CursoC#\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\CursoC#\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\CursoC#\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\CursoC#\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\CursoC#\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\CursoC#\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\CursoC#\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

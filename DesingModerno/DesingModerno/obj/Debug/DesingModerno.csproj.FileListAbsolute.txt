@@ -1,0 +1,13 @@
+C:\CursoC#\DesingModerno\DesingModerno\bin\Debug\DesingModerno.exe.config
+C:\CursoC#\DesingModerno\DesingModerno\bin\Debug\DesingModerno.exe
+C:\CursoC#\DesingModerno\DesingModerno\bin\Debug\DesingModerno.pdb
+C:\CursoC#\DesingModerno\DesingModerno\bin\Debug\Guna.UI2.dll
+C:\CursoC#\DesingModerno\DesingModerno\bin\Debug\Siticone.Desktop.UI.dll
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.csproj.AssemblyReference.cache
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.Form1.resources
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.Properties.Resources.resources
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.csproj.GenerateResource.cache
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.csproj.CoreCompileInputs.cache
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingMo.8EE2CF34.Up2Date
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.exe
+C:\CursoC#\DesingModerno\DesingModerno\obj\Debug\DesingModerno.pdb

@@ -1,0 +1,7 @@
+C:\CursoC#\EntradaSaida\EntradaSaida\bin\Debug\EntradaSaida.exe.config
+C:\CursoC#\EntradaSaida\EntradaSaida\bin\Debug\EntradaSaida.exe
+C:\CursoC#\EntradaSaida\EntradaSaida\bin\Debug\EntradaSaida.pdb
+C:\CursoC#\EntradaSaida\EntradaSaida\obj\Debug\EntradaSaida.csproj.AssemblyReference.cache
+C:\CursoC#\EntradaSaida\EntradaSaida\obj\Debug\EntradaSaida.csproj.CoreCompileInputs.cache
+C:\CursoC#\EntradaSaida\EntradaSaida\obj\Debug\EntradaSaida.exe
+C:\CursoC#\EntradaSaida\EntradaSaida\obj\Debug\EntradaSaida.pdb

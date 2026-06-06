@@ -1,0 +1,7 @@
+C:\CursoC#\Variaveis\Variaveis\bin\Debug\Variaveis.exe.config
+C:\CursoC#\Variaveis\Variaveis\bin\Debug\Variaveis.exe
+C:\CursoC#\Variaveis\Variaveis\bin\Debug\Variaveis.pdb
+C:\CursoC#\Variaveis\Variaveis\obj\Debug\Variaveis.csproj.AssemblyReference.cache
+C:\CursoC#\Variaveis\Variaveis\obj\Debug\Variaveis.csproj.CoreCompileInputs.cache
+C:\CursoC#\Variaveis\Variaveis\obj\Debug\Variaveis.exe
+C:\CursoC#\Variaveis\Variaveis\obj\Debug\Variaveis.pdb

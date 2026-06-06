@@ -1,0 +1,7 @@
+C:\CursoC#\Aplicacao\bin\Debug\Aplicacao.exe.config
+C:\CursoC#\Aplicacao\bin\Debug\Aplicacao.exe
+C:\CursoC#\Aplicacao\bin\Debug\Aplicacao.pdb
+C:\CursoC#\Aplicacao\obj\Debug\Aplicacao.csproj.AssemblyReference.cache
+C:\CursoC#\Aplicacao\obj\Debug\Aplicacao.csproj.CoreCompileInputs.cache
+C:\CursoC#\Aplicacao\obj\Debug\Aplicacao.exe
+C:\CursoC#\Aplicacao\obj\Debug\Aplicacao.pdb

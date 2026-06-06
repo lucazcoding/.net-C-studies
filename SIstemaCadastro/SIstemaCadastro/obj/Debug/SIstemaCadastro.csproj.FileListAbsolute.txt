@@ -1,0 +1,10 @@
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\bin\Debug\SIstemaCadastro.exe.config
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\bin\Debug\SIstemaCadastro.exe
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\bin\Debug\SIstemaCadastro.pdb
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.csproj.AssemblyReference.cache
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.Form1.resources
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.Properties.Resources.resources
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.csproj.GenerateResource.cache
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.csproj.CoreCompileInputs.cache
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.exe
+C:\CursoC#\SIstemaCadastro\SIstemaCadastro\obj\Debug\SIstemaCadastro.pdb

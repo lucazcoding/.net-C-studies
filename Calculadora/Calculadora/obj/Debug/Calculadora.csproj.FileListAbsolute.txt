@@ -1,0 +1,7 @@
+C:\CursoC#\Calculadora\Calculadora\bin\Debug\Calculadora.exe.config
+C:\CursoC#\Calculadora\Calculadora\bin\Debug\Calculadora.exe
+C:\CursoC#\Calculadora\Calculadora\bin\Debug\Calculadora.pdb
+C:\CursoC#\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\CursoC#\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\CursoC#\Calculadora\Calculadora\obj\Debug\Calculadora.exe
+C:\CursoC#\Calculadora\Calculadora\obj\Debug\Calculadora.pdb

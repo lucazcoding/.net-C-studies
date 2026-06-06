@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CursoC#\\ManipularString\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7E9D22-3FFA-4EB5-A1AA-C24B2742949A}|ManipularString\\ManipularString.csproj|c:\\cursoc#\\manipularstring\\manipularstring\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C7E9D22-3FFA-4EB5-A1AA-C24B2742949A}|ManipularString\\ManipularString.csproj|solutionrelative:manipularstring\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7E9D22-3FFA-4EB5-A1AA-C24B2742949A}|ManipularString\\ManipularString.csproj|C:\\CursoC#\\ManipularString\\manipularstring\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3C7E9D22-3FFA-4EB5-A1AA-C24B2742949A}|ManipularString\\ManipularString.csproj|solutionrelative:manipularstring\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\CursoC#\\ManipularString\\ManipularString\\Form1.cs",
+              "RelativeDocumentMoniker": "ManipularString\\Form1.cs",
+              "ToolTip": "C:\\CursoC#\\ManipularString\\ManipularString\\Form1.cs*",
+              "RelativeToolTip": "ManipularString\\Form1.cs*",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwMcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T16:00:05.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\CursoC#\\ManipularString\\ManipularString\\Form1.cs",
+              "RelativeDocumentMoniker": "ManipularString\\Form1.cs",
+              "ToolTip": "C:\\CursoC#\\ManipularString\\ManipularString\\Form1.cs [Design]*",
+              "RelativeToolTip": "ManipularString\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T15:59:34.702Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

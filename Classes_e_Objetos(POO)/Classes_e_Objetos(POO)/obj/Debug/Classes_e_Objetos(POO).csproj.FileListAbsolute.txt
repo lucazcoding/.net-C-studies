@@ -1,0 +1,7 @@
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\bin\Debug\Classes_e_Objetos(POO).exe.config
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\bin\Debug\Classes_e_Objetos(POO).exe
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\bin\Debug\Classes_e_Objetos(POO).pdb
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\obj\Debug\Classes_e_Objetos(POO).csproj.AssemblyReference.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\obj\Debug\Classes_e_Objetos(POO).csproj.CoreCompileInputs.cache
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\obj\Debug\Classes_e_Objetos(POO).exe
+C:\CursoC#\Classes_e_Objetos(POO)\Classes_e_Objetos(POO)\obj\Debug\Classes_e_Objetos(POO).pdb

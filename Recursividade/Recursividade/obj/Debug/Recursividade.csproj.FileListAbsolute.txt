@@ -1,0 +1,7 @@
+C:\CursoC#\Recursividade\Recursividade\bin\Debug\Recursividade.exe.config
+C:\CursoC#\Recursividade\Recursividade\bin\Debug\Recursividade.exe
+C:\CursoC#\Recursividade\Recursividade\bin\Debug\Recursividade.pdb
+C:\CursoC#\Recursividade\Recursividade\obj\Debug\Recursividade.csproj.AssemblyReference.cache
+C:\CursoC#\Recursividade\Recursividade\obj\Debug\Recursividade.csproj.CoreCompileInputs.cache
+C:\CursoC#\Recursividade\Recursividade\obj\Debug\Recursividade.exe
+C:\CursoC#\Recursividade\Recursividade\obj\Debug\Recursividade.pdb

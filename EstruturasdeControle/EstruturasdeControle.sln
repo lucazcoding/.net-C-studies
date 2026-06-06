@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EstruturasdeControle", "EstruturasdeControle\EstruturasdeControle.csproj", "{1059CED3-9C82-4BCE-A3BE-EBF23BA8678E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1059CED3-9C82-4BCE-A3BE-EBF23BA8678E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1059CED3-9C82-4BCE-A3BE-EBF23BA8678E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1059CED3-9C82-4BCE-A3BE-EBF23BA8678E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1059CED3-9C82-4BCE-A3BE-EBF23BA8678E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7355257E-288C-4174-835A-988A878DB763}
+	EndGlobalSection
+EndGlobal
